@@ -1,0 +1,10 @@
+.env
+.env.*
+.venv/
+__pycache__/
+.RData
+.Rhistory
+.DS_Store
+*.pyc
+tmp_fig5_stats.R
+scripts/compile/merge_rewrites.py
